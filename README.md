@@ -11,3 +11,8 @@ Atualização em Tempo Real: A tela do terminal é limpa a cada segundo, criando
 
 Notificação de Conclusão: Uma mensagem "TEMPO ESGOTADO!" é exibida ao final da contagem.
 
+## Nota de Compatibilidade
+O script utiliza o comando os.system('cls') para limpar a tela do terminal, que é o padrão para o sistema operacional Windows. Para executar em sistemas baseados em Unix (como Linux ou macOS), pode ser necessário alterar esta linha no código para os.system('clear') para que a funcionalidade de limpeza de tela funcione corretamente.
+
+## Dependências
+Este projeto não requer a instalação de nenhuma biblioteca externa, pois utiliza apenas os módulos time e os, que são parte da biblioteca padrão do Python.
